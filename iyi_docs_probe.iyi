@@ -1,0 +1,19 @@
+# A tiny module that exists only so docs.iyi.dev has something real to build
+# on demand: its release checks the request, build and publish path end to end.
+#
+# ```
+# import iyi_docs_probe
+#
+# DocsProbe.new.greeting # => "hello from the docs probe"
+# ```
+module iyi_docs_probe
+
+pub VERSION = "0.1.0"
+
+# The one exported type. Its name is what the docs smoke test looks for.
+pub struct DocsProbe
+  # A fixed greeting, so a rendered page can be checked against it.
+  def greeting : String
+    "hello from the docs probe"
+  end
+end
